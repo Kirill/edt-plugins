@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?compositeArtifactRepository version='1.0.0'?>
+<repository name='1C:EDT Plugins Repository (kirill)' type='org.eclipse.equinox.internal.p2.artifact.repository.CompositeArtifactRepository' version='1.0.0'>
+  <properties size='1'>
+    <property name='p2.timestamp' value='1796222296799'/>
+  </properties>
+  <children size='11'>
+    <child location='https://tormozit.github.io/EDT.Comfort/'/>
+    <child location='https://ditrixnew.github.io/EDT-MCP/'/>
+    <child location='https://bia-technologies.github.io/edt-test-runner/repository/'/>
+    <child location='https://edt.1c.ru/downloads/releases/plugins/language-tool/'/>
+    <child location='https://www.liclipse.com/text/updates'/>
+    <child location='https://raw.githubusercontent.com/iloveeclipse/plugins/latest/'/>
+    <child location='jar:https://github.com/Xelgo/edt-extension-tweaks/releases/latest/download/edt-extension-tweaks-update-site.zip!/'/>
+    <child location='https://marmyshev.gitlab.io/edt-editing/update'/>
+    <child location='https://oxotka.github.io/git-flow-edt/'/>
+    <child location='jar:https://github.com/ZigRinat85/PluginEDT/releases/latest/download/build.zip!/'/>
+    <child location='jar:https://github.com/Jimmo910/edt-fast-button/releases/latest/download/edt-fast-button-0.1.5.zip!/'/>
+  </children>
+</repository>

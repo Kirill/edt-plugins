@@ -1,0 +1,53 @@
+name: Update Dynamic Plugin Links
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check latest release for Jimmo910/edt-fast-button
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          LATEST_URL=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/Jimmo910/edt-fast-button/releases/latest" \
+            | jq -r '.assets[] | select(.name | endswith(".zip")) | .browser_download_url' | head -n 1)
+
+          if [ -z "$LATEST_URL" ] || [ "$LATEST_URL" == "null" ]; then
+            echo "Could not fetch latest zip asset URL"
+            exit 0
+          fi
+
+          NEW_P2_URL="jar:${LATEST_URL}!/"
+          echo "Resolved P2 URL: $NEW_P2_URL"
+
+          CURRENT_P2_URL=$(grep -o "jar:https://github.com/Jimmo910/edt-fast-button/[^']*!/" repository/compositeContent.xml || true)
+
+          if [ -n "$CURRENT_P2_URL" ] && [ "$CURRENT_P2_URL" != "$NEW_P2_URL" ]; then
+            NEW_TS=$(date +%s%3N)
+            sed -i "s|$CURRENT_P2_URL|$NEW_P2_URL|g" repository/compositeContent.xml repository/compositeArtifacts.xml
+            sed -i "s|value='[0-9]\+'|value='${NEW_TS}'|g" repository/compositeContent.xml repository/compositeArtifacts.xml
+            echo "updated=true" >> $GITHUB_OUTPUT
+          else
+            echo "updated=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Commit and push changes
+        if: steps.check.outputs.updated == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repository/compositeContent.xml repository/compositeArtifacts.xml
+          git commit -m "chore: update edt-fast-button release URL"
+          git push
