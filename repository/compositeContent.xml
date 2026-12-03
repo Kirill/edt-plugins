@@ -4,7 +4,7 @@
   <properties size='1'>
     <property name='p2.timestamp' value='1796222296799'/>
   </properties>
-  <children size='11'>
+  <children size='12'>
     <child location='https://tormozit.github.io/EDT.Comfort/'/>
     <child location='https://ditrixnew.github.io/EDT-MCP/'/>
     <child location='https://bia-technologies.github.io/edt-test-runner/repository/'/>
@@ -14,6 +14,7 @@
     <child location='jar:https://github.com/Xelgo/edt-extension-tweaks/releases/latest/download/edt-extension-tweaks-update-site.zip!/'/>
     <child location='https://marmyshev.gitlab.io/edt-editing/update'/>
     <child location='https://oxotka.github.io/git-flow-edt/'/>
+    <child location='https://litonchik.github.io/ones_edt_themes/repository/'/>
     <child location='jar:https://github.com/ZigRinat85/PluginEDT/releases/latest/download/build.zip!/'/>
     <child location='jar:https://github.com/Jimmo910/edt-fast-button/releases/latest/download/edt-fast-button-0.1.5.zip!/'/>
   </children>
