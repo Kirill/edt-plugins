@@ -1,86 +1,36 @@
-name: 🧩 Предложить новый плагин
-description: Заявка на включение плагина в единый агрегатор 1C:EDT
-title: "[Новый плагин]: "
-labels: ["enhancement", "new-plugin"]
+name: Update Dynamic Plugin Links
 
-body:
-  - type: markdown
-    attributes:
-      value: |
-        Спасибо за желание пополнить каталог плагинов для 1C:EDT! Пожалуйста, заполните информацию ниже.
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
 
-  - type: input
-    id: plugin-name
-    attributes:
-      label: Название плагина
-      placeholder: Например, EDT Magic Helper
-    validations:
-      required: true
+permissions:
+  contents: write
 
-  - type: input
-    id: repo-url
-    attributes:
-      label: Ссылка на исходный репозиторий
-      placeholder: Например, адрес репозитория на GitHub или GitLab
-    validations:
-      required: true
+jobs:
+  update-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-  - type: dropdown
-    id: source-type
-    attributes:
-      label: Тип источника обновлений
-      description: Выберите «GitHub Releases (.zip)», если у плагина нет отдельного p2-сайта, а обновления выкладываются zip-архивом в релизы GitHub
-      options:
-        - p2 Update Site (прямая ссылка на сайт обновлений)
-        - GitHub Releases (.zip архив в последнем релизе)
-    validations:
-      required: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-  - type: input
-    id: update-site
-    attributes:
-      label: Ссылка на Update Site (или прямой URL на .zip релиза)
-      description: Для «GitHub Releases» можно указать ссылку на сам репозиторий — актуальный .zip подтянется автоматически
-      placeholder: Адрес p2 update-site или ссылка на релиз
-    validations:
-      required: true
+      - name: Check latest releases from plugins.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/sync_repo.py update-releases
 
-  - type: dropdown
-    id: category
-    attributes:
-      label: Категория
-      options:
-        - 🛠️ Разработка и 1С-инструменты
-        - 🔀 Git и контроль версий
-        - 🧪 Тестирование
-        - 🤖 ИИ-ассистенты
-        - 🎨 Редактор и интерфейс
-    validations:
-      required: true
-
-  - type: input
-    id: license
-    attributes:
-      label: Лицензия
-      placeholder: Например, MIT, EPL-2.0, Apache-2.0
-    validations:
-      required: false
-
-  - type: textarea
-    id: description
-    attributes:
-      label: Краткое описание плагина
-      description: 1–2 предложения о том, какую задачу решает плагин
-      placeholder: Позволяет быстро генерировать...
-    validations:
-      required: true
-
-  - type: checkboxes
-    id: checklist
-    attributes:
-      label: Проверка перед отправкой
-      options:
-        - label: Я убедился, что этого плагина еще нет в списке README
-          required: true
-        - label: Плагин устанавливается и работает без ошибок в актуальной версии 1C:EDT
-          required: true
+      - name: Commit and push changes
+        run: |
+          if [[ -n $(git status --porcelain) ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add plugins.json repository/compositeContent.xml repository/compositeArtifacts.xml
+            git commit -m "chore: update dynamic plugin release URLs"
+            git push
+          fi
