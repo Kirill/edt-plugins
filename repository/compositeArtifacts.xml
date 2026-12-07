@@ -2,9 +2,9 @@
 <?compositeArtifactRepository version='1.0.0'?>
 <repository name='1C:EDT Plugins Repository (kirill)' type='org.eclipse.equinox.internal.p2.artifact.repository.CompositeArtifactRepository' version='1.0.0'>
   <properties size='1'>
-    <property name='p2.timestamp' value='1796222296799'/>
+    <property name='p2.timestamp' value='1796630788676'/>
   </properties>
-  <children size='12'>
+  <children size='15'>
     <child location='https://tormozit.github.io/EDT.Comfort/'/>
     <child location='https://ditrixnew.github.io/EDT-MCP/'/>
     <child location='https://bia-technologies.github.io/edt-test-runner/repository/'/>
@@ -15,6 +15,9 @@
     <child location='https://marmyshev.gitlab.io/edt-editing/update'/>
     <child location='https://oxotka.github.io/git-flow-edt/'/>
     <child location='https://litonchik.github.io/ones_edt_themes/repository/'/>
+    <child location='https://pavel-aparin.github.io/edt-favorites/'/>
+    <child location='https://pavel-aparin.github.io/edt-console-tab/'/>
+    <child location='https://pavel-aparin.github.io/edt-admin-console/'/>
     <child location='jar:https://github.com/ZigRinat85/PluginEDT/releases/latest/download/build.zip!/'/>
     <child location='jar:https://github.com/Jimmo910/edt-fast-button/releases/latest/download/edt-fast-button-0.1.5.zip!/'/>
   </children>
