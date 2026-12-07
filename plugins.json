@@ -1,0 +1,152 @@
+[
+  {
+    "name": "EDT Comfort (Комфорт)",
+    "repo_label": "tormozit/EDT.Comfort",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "MIT",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Навигация, наборы объектов, направляющие отступов, улучшения редактора BSL, отладка, сравнение и интеграция с ИР.",
+    "location": "https://tormozit.github.io/EDT.Comfort/"
+  },
+  {
+    "name": "EDT Extension Tweaks",
+    "repo_label": "Xelgo/edt-extension-tweaks",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "EPL-2.0",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Плагин упрощает работу с расширениями, внешними обработками и отчетами, конструктором запросов, контекстной подсказкой результатов запросов и параметров методов, отбором измененных Git-объектов в Навигаторе, обновлением ИБ из EDT и методами &ИзменениеИКонтроль.",
+    "location": "jar:https://github.com/Xelgo/edt-extension-tweaks/releases/latest/download/edt-extension-tweaks-update-site.zip!/"
+  },
+  {
+    "name": "Disable Editing Plugin",
+    "repo_label": "marmyshev/edt-editing",
+    "repo_host": "gitlab.com",
+    "source_type": "update_site",
+    "license": "EPL-2.0",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Блокировка редактирования объектов на поддержке по правилам и цветовая индикация режима «только для чтения».",
+    "location": "https://marmyshev.gitlab.io/edt-editing/update"
+  },
+  {
+    "name": "Configuration Repository (PluginEDT)",
+    "repo_label": "ZigRinat85/PluginEDT",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "EPL-2.0",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Подключение и работа со стандартным хранилищем конфигурации 1С напрямую из среды EDT.",
+    "location": "jar:https://github.com/ZigRinat85/PluginEDT/releases/latest/download/build.zip!/"
+  },
+  {
+    "name": "EDT Favorites",
+    "repo_label": "pavel-aparin/edt-favorites",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "—",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Фильтрация дерева объектов в Навигаторе (только измененные и избранные объекты), быстрый переход по списку, а также открытие Проводника, Git-shell и VSCode из контекстного меню.",
+    "location": "https://pavel-aparin.github.io/edt-favorites/"
+  },
+  {
+    "name": "Консоль администрирования кластеров 1С",
+    "repo_label": "pavel-aparin/edt-admin-console",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "MIT",
+    "category": "🛠️ Разработка и 1С-инструменты",
+    "description": "Переключение между кластерами разных версий платформы без перерегистрации утилит, просмотр серверов и баз, управление блокировками и отключение сеансов.",
+    "location": "https://pavel-aparin.github.io/edt-admin-console/"
+  },
+  {
+    "name": "Git Flow",
+    "repo_label": "Oxotka/git-flow-edt",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "MIT",
+    "category": "🔀 Git и контроль версий",
+    "description": "Удобная Git-панель: подготовка файлов, коммиты, синхронизация, управление ветками, граф истории и создание PR/MR.",
+    "location": "https://oxotka.github.io/git-flow-edt/"
+  },
+  {
+    "name": "EDT Fast Button",
+    "repo_label": "Jimmo910/edt-fast-button",
+    "repo_host": "github.com",
+    "source_type": "github_release",
+    "license": "EPL-2.0",
+    "category": "🔀 Git и контроль версий",
+    "description": "Быстрые кнопки безопасных Git-операций на панели инструментов EDT.",
+    "location": "jar:https://github.com/Jimmo910/edt-fast-button/releases/download/v0.1.5/edt-fast-button-0.1.5.zip!/"
+  },
+  {
+    "name": "YAXUnit Runner",
+    "repo_label": "bia-technologies/edt-test-runner",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "Apache-2.0",
+    "category": "🧪 Тестирование",
+    "description": "Запуск и отладка модульных тестов YAXUnit прямо из 1C:EDT (требует расширения YAXUnit .cfe в ИБ).",
+    "location": "https://bia-technologies.github.io/edt-test-runner/repository/"
+  },
+  {
+    "name": "EDT MCP Server",
+    "repo_label": "ditrixnew/EDT-MCP",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "AGPL-3.0",
+    "category": "🤖 ИИ-ассистенты",
+    "description": "Сервер Model Context Protocol для подключения ИИ-ассистентов к среде разработки EDT.",
+    "location": "https://ditrixnew.github.io/EDT-MCP/"
+  },
+  {
+    "name": "AnyEdit Tools",
+    "repo_label": "iloveeclipse/anyedittools",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "EPL-2.0",
+    "category": "🎨 Редактор и интерфейс",
+    "description": "Конвертация регистров и кодировок, сравнение с буфером обмена, автоформатирование и очистка пробелов при сохранении.",
+    "location": "https://raw.githubusercontent.com/iloveeclipse/plugins/latest/"
+  },
+  {
+    "name": "Language Tool",
+    "repo_label": "1C:EDT Official",
+    "repo_host": "edt.1c.ru",
+    "source_type": "update_site",
+    "license": "Proprietary",
+    "category": "🎨 Редактор и интерфейс",
+    "description": "Официальный плагин проверки орфографии и грамматики в коде и комментариях от фирмы «1С».",
+    "location": "https://edt.1c.ru/downloads/releases/plugins/language-tool/"
+  },
+  {
+    "name": "LiClipseText",
+    "repo_label": "fabioz/liclipsetext",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "EPL-1.0",
+    "category": "🎨 Редактор и интерфейс",
+    "description": "Подсветка синтаксиса для дополнительных форматов файлов (JSON, YAML, Markdown, XML и др.).",
+    "location": "https://www.liclipse.com/text/updates"
+  },
+  {
+    "name": "Темы для 1С:EDT",
+    "repo_label": "litonchik/ones_edt_themes",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "MIT",
+    "category": "🎨 Редактор и интерфейс",
+    "description": "Цветовые темы интерфейса и редакторов для 1С:EDT 2026. 11 палитр, настройка цветов и шрифта, подсветка BSL и языка запросов.",
+    "location": "https://litonchik.github.io/ones_edt_themes/repository/"
+  },
+  {
+    "name": "EDT Console Tab",
+    "repo_label": "pavel-aparin/edt-console-tab",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "—",
+    "category": "🎨 Редактор и интерфейс",
+    "description": "Встроенный терминал (git-bash) на базе Eclipse TM Terminal с автоматическим открытием в корневой директории проекта.",
+    "location": "https://pavel-aparin.github.io/edt-console-tab/"
+  }
+]
