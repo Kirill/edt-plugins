@@ -2,9 +2,9 @@
 <?compositeArtifactRepository version='1.0.0'?>
 <repository name="1C:EDT Plugins Repository (kirill)" type="org.eclipse.equinox.internal.p2.artifact.repository.CompositeArtifactRepository" version="1.0.0">
   <properties size="1">
-    <property name="p2.timestamp" value="1796644374945" />
+    <property name="p2.timestamp" value="1798566146264" />
   </properties>
-  <children size="15">
+  <children size="16">
     <child location="https://tormozit.github.io/EDT.Comfort/" />
     <child location="jar:https://github.com/Xelgo/edt-extension-tweaks/releases/latest/download/edt-extension-tweaks-update-site.zip!/" />
     <child location="https://marmyshev.gitlab.io/edt-editing/update" />
@@ -20,5 +20,6 @@
     <child location="https://www.liclipse.com/text/updates" />
     <child location="https://litonchik.github.io/ones_edt_themes/repository/" />
     <child location="https://pavel-aparin.github.io/edt-console-tab/" />
+    <child location="https://desko77.github.io/ai-edt/" />
   </children>
 </repository>

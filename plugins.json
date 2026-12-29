@@ -148,5 +148,15 @@
     "category": "🎨 Редактор и интерфейс",
     "description": "Встроенный терминал (git-bash) на базе Eclipse TM Terminal с автоматическим открытием в корневой директории проекта.",
     "location": "https://pavel-aparin.github.io/edt-console-tab/"
+  },
+  {
+    "name": "AI-EDT",
+    "repo_label": "Desko77/ai-edt",
+    "repo_host": "github.com",
+    "source_type": "update_site",
+    "license": "AGPL-3.0",
+    "category": "🤖 ИИ-ассистенты",
+    "description": "MCP-сервер в виде плагина внутри запущенного экземпляра 1C:EDT: даёт AI-ассистентам (Claude, Cursor, GitHub Copilot) семантический доступ к метаданным и BSL, управлению отладчиком, проверке проекта и работе с подключённой информационной базой.",
+    "location": "https://desko77.github.io/ai-edt/"
   }
 ]
